@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABC Company - Add Employee</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <div id="head">
+        <h1>
+            <span style="color: red;">A</span><span style="color: yellow;">B</span><span style="color: green;">C</span>
+            <span style="color: white;"> - Email Marketing Tool</span>
+        </h1>
+    </div>
+
+    <!-- Navigation Section -->
+    <nav id="navi">
+        <span class="m1"><a href="admin.html">Admin Home</a></span>
+        <span class="m2"><a href="email.html">Send Emails</a></span>
+        <span class="m3"><a href="index.html">Logout</a></span>
+    </nav>
+
+    <!-- Main Content Section -->
+    <div id="mainpage">
+        <div class="form-container">
+            <h1 align="center">Add Employee</h1>
+
+            <form method="post" action="AddEmployee">
+                <table align="center" class="register-table">
+                    <tr>
+                        <td>Employee ID:</td>
+                        <td>:</td>
+                        <td><input type="number" name="e1" placeholder="Enter Employee ID" required></td>
+                    </tr>
+                    <tr>
+                        <td>Employee Name:</td>
+                        <td>:</td>
+                        <td><input type="text" name="e2" placeholder="Enter Employee Name" required></td>
+                    </tr>
+                    <tr>
+                        <td>Login ID (Email):</td>
+                        <td>:</td>
+                        <td><input type="email" name="e3" placeholder="Enter Login Email" required></td>
+                    </tr>
+                    <tr>
+                        <td>Password:</td>
+                        <td>:</td>
+                        <td><input type="password" name="e4" placeholder="Enter Password" required></td>
+                    </tr>
+                    <tr>
+                        <td><input type="submit" value="Add Employee" class="btn-primary"></td>
+                        <td></td>
+                        <td><input type="reset" value="Clear Form" class="btn-secondary"></td>
+                    </tr>
+                </table>
+            </form>
+
+            <div class="form-info">
+                <p><strong>Note:</strong> The employee will use the Login ID (Email) and Password to access the system.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Section -->
+    <div id="footer">
+        <p>&copy; 2024 ABC Company - Email Marketing Tool</p>
+    </div>
+</body>
+</html>

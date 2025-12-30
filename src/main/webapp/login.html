@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABC Company - Login</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <div id="head">
+        <h1>
+            <span style="color: red;">A</span><span style="color: yellow;">B</span><span style="color: green;">C</span>
+            <span style="color: white;"> - Email Marketing Tool</span>
+        </h1>
+    </div>
+
+    <!-- Navigation Section -->
+    <nav id="navi">
+        <span class="m1"><a href="index.html">Home</a></span>
+        <span class="m2"><a href="login.html">Login</a></span>
+    </nav>
+
+    <!-- Main Content Section -->
+    <div id="mainpage">
+        <div class="login-container">
+            <h1>Login for Admin or Employee</h1>
+
+            <form method="post" action="LoginCheck">
+                <div class="form-group">
+                    <label for="username">Username (Email):</label>
+                    <input type="text" id="username" name="n1" placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="p1" placeholder="Enter your password" required>
+                </div>
+
+                <div class="form-group">
+                    <input type="submit" value="Login" class="btn-primary">
+                </div>
+            </form>
+
+            <div class="login-info">
+                <p><strong>Admin Login:</strong> admin / admin@123</p>
+                <p><strong>Employee Login:</strong> Use credentials provided by admin</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Section -->
+    <div id="footer">
+        <p>&copy; 2024 ABC Company - Email Marketing Tool</p>
+    </div>
+</body>
+</html>

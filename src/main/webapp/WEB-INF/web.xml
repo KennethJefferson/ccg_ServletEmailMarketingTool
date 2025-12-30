@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee
+                             http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd"
+         id="EmailMarketingTool"
+         version="4.0">
+
+    <display-name>Email Marketing Tool</display-name>
+    <description>A web application for email marketing using Java Servlets</description>
+
+    <!-- Welcome File List -->
+    <welcome-file-list>
+        <welcome-file>index.html</welcome-file>
+    </welcome-file-list>
+
+    <!-- Session Configuration -->
+    <session-config>
+        <session-timeout>30</session-timeout>
+    </session-config>
+
+    <!--
+        Note: Servlet mappings are handled via @WebServlet annotations in the Java classes.
+        If you prefer XML configuration, uncomment and use the following:
+    -->
+
+    <!--
+    <servlet>
+        <servlet-name>LoginCheckServlet</servlet-name>
+        <servlet-class>com.emailmarketing.servlets.LoginCheckServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LoginCheckServlet</servlet-name>
+        <url-pattern>/LoginCheck</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>AddEmployeeServlet</servlet-name>
+        <servlet-class>com.emailmarketing.servlets.AddEmployeeServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AddEmployeeServlet</servlet-name>
+        <url-pattern>/AddEmployee</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>EmployeeHomeServlet</servlet-name>
+        <servlet-class>com.emailmarketing.servlets.EmployeeHomeServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>EmployeeHomeServlet</servlet-name>
+        <url-pattern>/Employee</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>EmailSenderServlet</servlet-name>
+        <servlet-class>com.emailmarketing.servlets.EmailSenderServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>EmailSenderServlet</servlet-name>
+        <url-pattern>/EmailSender</url-pattern>
+    </servlet-mapping>
+    -->
+
+</web-app>

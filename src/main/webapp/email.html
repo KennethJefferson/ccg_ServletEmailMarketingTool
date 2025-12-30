@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABC Company - Send Email</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <div id="head">
+        <h1>
+            <span style="color: red;">A</span><span style="color: yellow;">B</span><span style="color: green;">C</span>
+            <span style="color: white;"> - Email Marketing Tool</span>
+        </h1>
+    </div>
+
+    <!-- Navigation Section -->
+    <nav id="navi">
+        <span class="m1"><a href="index.html">Home</a></span>
+        <span class="m2"><a href="email.html">Send Emails</a></span>
+        <span class="m3"><a href="index.html">Logout</a></span>
+    </nav>
+
+    <!-- Main Content Section -->
+    <div id="mainpage">
+        <div class="email-container">
+            <h1 align="center">Send Email</h1>
+
+            <form method="post" action="EmailSender">
+                <table align="center" class="email-table">
+                    <tr>
+                        <td>Email To:</td>
+                        <td>:</td>
+                        <td><input type="email" name="eid" placeholder="recipient@example.com" size="40" required></td>
+                    </tr>
+                    <tr>
+                        <td>Subject:</td>
+                        <td>:</td>
+                        <td><input type="text" name="sub" placeholder="Enter email subject" size="40" required></td>
+                    </tr>
+                    <tr>
+                        <td valign="top">Email Body:</td>
+                        <td valign="top">:</td>
+                        <td>
+                            <textarea name="bdy" rows="15" cols="50"
+                                placeholder="Compose your email message here...
+
+Example:
+Hello,
+
+This mail is to share you the latest trends on technology in the industry.
+
+Best Regards,
+ABC Company" required></textarea>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="3" align="center">
+                            <input type="submit" value="Send Email" class="btn-primary">
+                            <input type="reset" value="Clear" class="btn-secondary">
+                        </td>
+                    </tr>
+                </table>
+            </form>
+
+            <div class="email-tips">
+                <h3>Email Marketing Tips</h3>
+                <ul>
+                    <li>Use clear and concise subject lines</li>
+                    <li>Personalize your message when possible</li>
+                    <li>Include a clear call-to-action</li>
+                    <li>Keep your message professional</li>
+                    <li>Proofread before sending</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Section -->
+    <div id="footer">
+        <p>&copy; 2024 ABC Company - Email Marketing Tool</p>
+    </div>
+</body>
+</html>
